@@ -19,6 +19,7 @@
         <a href="#compare" data-i18n="navCompare">Free vs Pro</a>
         <a href="#pricing" data-i18n="navPricing">Pricing</a>
         <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener">Telegram</a>
       </nav>
       <div class="nav-actions">
         <button id="langToggle" class="btn btn-ghost">العربية</button>
@@ -177,8 +178,8 @@
           <p data-i18n="a1">Open KingSetup Pro → click the FREE badge (or Settings ⚙ → License) → click "Copy Device ID". Paste that XXXX-XXXX-XXXX-XXXX code at checkout.</p>
         </details>
         <details>
-          <summary data-i18n="q2">How is my license key generated automatically after payment?</summary>
-          <p data-i18n="a2">When your payment completes, our secure serverless backend verifies the payment webhook, signs a KSPRO1 RSA-SHA256 license locked to your Device ID, and displays + emails your .lic file instantly.</p>
+          <summary data-i18n="q2">How do I pay and receive my license key?</summary>
+          <p data-i18n="a2">Enter your Device ID and continue to our official Telegram Bot. Once payment is confirmed, our secure backend signs a KSPRO1 RSA-SHA256 license locked to your Device ID and sends it privately in chat.</p>
         </details>
         <details>
           <summary data-i18n="q3">Does activation work offline after formatting Windows?</summary>
@@ -191,6 +192,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>♛ <strong>KingSetup Pro</strong> — © 2026</span>
+      <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener" style="color:#f59e0b;text-decoration:none;font-weight:600;">✈ Telegram: @kingsetuppro</a>
       <span class="muted">Offline RSA-SHA256 Licensing • Third-party software downloaded from official publishers</span>
     </div>
   </footer>
@@ -200,23 +202,23 @@
     <div class="modal-card">
       <button id="closeModal" class="modal-close" aria-label="Close">×</button>
       <h3 id="modalPlanTitle">Pro — Lifetime ($50)</h3>
-      <p class="muted small" data-i18n="modalNote">Your license key will be cryptographically locked to the Device ID below and sent immediately after payment.</p>
+      <p class="muted small" data-i18n="modalNote">Your license key will be cryptographically locked to the Device ID below and sent privately via our official Telegram Bot after payment.</p>
 
       <form id="checkoutForm">
         <label>
-          <span data-i18n="lblName">Full Name / Shop Name *</span>
-          <input type="text" id="custName" required placeholder="e.g. KingBek Tech Shop" />
+          <span data-i18n="lblName">Full Name / Shop Name (optional)</span>
+          <input type="text" id="custName" placeholder="e.g. KingBek Tech Shop" />
         </label>
         <label>
-          <span data-i18n="lblEmail">Email Address *</span>
-          <input type="email" id="custEmail" required placeholder="you@example.com" />
+          <span data-i18n="lblEmail">Email Address (optional)</span>
+          <input type="email" id="custEmail" placeholder="you@example.com" />
         </label>
         <label>
           <span data-i18n="lblDevice">Device ID * (from KingSetup Pro → License)</span>
           <input type="text" id="custDeviceId" required placeholder="A1B2-C3D4-E5F6-0718" maxlength="19" />
           <small id="deviceIdHint" class="hint">Format: XXXX-XXXX-XXXX-XXXX</small>
         </label>
-        <button type="submit" class="btn btn-gold btn-block btn-lg" data-i18n="btnProceedPay">Continue to Payment &amp; Auto-Generate Key</button>
+        <button type="submit" class="btn btn-gold btn-block btn-lg" data-i18n="btnProceedPay">Continue to Payment on Telegram Bot ✈</button>
       </form>
 
       <div id="checkoutResult" class="result-box hidden"></div>

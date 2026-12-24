@@ -43,15 +43,15 @@ const translations = {
     faqTitle: "الأسئلة الشائعة",
     q1: "أين أجد رمز الجهاز (Device ID)؟",
     a1: "افتح KingSetup Pro ← اضغط على شارة FREE (أو الإعدادات ⚙ ← License) ← اضغط Copy Device ID ثم الصقه عند الدفع.",
-    q2: "كيف يتم توليد مفتاح التفعيل تلقائياً بعد الدفع؟",
-    a2: "فور تأكيد الدفع، يستقبل خادمنا الآمن إشعار الدفع (Webhook)، ويوقّع مفتاح KSPRO1 مرتبطاً برمز جهازك عبر RSA-SHA256 ويرسله لك مباشرة.",
+    q2: "كيف يتم الدفع وتوليد مفتاح التفعيل؟",
+    a2: "أدخل رمز جهازك (Device ID) ثم اضغط للمتابعة عبر بوت تيليجرام الرسمي؛ بعد إتمام الدفع وتأكيده، يوقّع خادمنا الآمن مفتاح KSPRO1 مرتبطاً برمز جهازك عبر RSA-SHA256 ويرسله لك مباشرة في الخاص.",
     q3: "هل يعمل التفعيل بدون إنترنت بعد الفورمات؟",
     a3: "نعم! التحقق يتم محلياً 100% باستخدام المفتاح العام المدمج داخل البرنامج دون حاجة للاتصال بالإنترنت.",
-    modalNote: "سيتم قفل مفتاح الترخيص رقمياً على رمز الجهاز (Device ID) أدناه وتوليده تلقائياً بعد الدفع.",
-    lblName: "الاسم الكامل / اسم الورشة *",
-    lblEmail: "البريد الإلكتروني *",
+    modalNote: "سيتم قفل مفتاح الترخيص رقمياً على رمز الجهاز (Device ID) أدناه وإرساله لك عبر بوت تيليجرام الرسمي بعد الدفع.",
+    lblName: "الاسم الكامل / اسم الورشة (اختياري)",
+    lblEmail: "البريد الإلكتروني (اختياري)",
     lblDevice: "رمز الجهاز Device ID * (من داخل KingSetup Pro)",
-    btnProceedPay: "المتابعة للدفع وتوليد المفتاح تلقائياً"
+    btnProceedPay: "المتابعة للدفع عبر بوت تيليجرام ✈"
   }
 };
 
@@ -81,6 +81,29 @@ const deviceInput = document.getElementById("custDeviceId");
 const deviceHint = document.getElementById("deviceIdHint");
 const resultBox = document.getElementById("checkoutResult");
 let selectedPlan = "pro-lifetime";
+let tgUserId = "";
+let refCode = "";
+// Put your exact Telegram bot username (without @) here!
+const TELEGRAM_BOT_USERNAME = "kingsetup_Pro_bot";
+// Optional: only set this if you later connect a direct card webhook server (e.g. Paddle / Polar / Stripe)
+const PAYMENT_API_BASE = "";
+
+// Pre-fill plan, Device ID, Telegram user, and referral code from URL (?plan=pro-year&device=...&tg=...&ref=...)
+const params = new URLSearchParams(window.location.search);
+if (params.get("tg")) tgUserId = params.get("tg");
+if (params.get("ref")) refCode = params.get("ref");
+if (params.get("device")) {
+  deviceInput.value = params.get("device").toUpperCase();
+}
+if (params.get("plan")) {
+  const targetPlan = params.get("plan");
+  const matchBtn = document.querySelector(`.buy-btn[data-plan="${targetPlan}"]`);
+  if (matchBtn) {
+    selectedPlan = targetPlan;
+    modalTitle.textContent = matchBtn.dataset.label;
+    modal.classList.remove("hidden");
+  }
+}
 
 document.querySelectorAll(".buy-btn").forEach(btn => {
   btn.addEventListener("click", () => {
@@ -108,7 +131,7 @@ deviceInput.addEventListener("input", () => {
   }
 });
 
-document.getElementById("checkoutForm").addEventListener("submit", e => {
+document.getElementById("checkoutForm").addEventListener("submit", async e => {
   e.preventDefault();
   const name = document.getElementById("custName").value.trim();
   const email = document.getElementById("custEmail").value.trim();
@@ -120,11 +143,48 @@ document.getElementById("checkoutForm").addEventListener("submit", e => {
     return;
   }
 
+  if (PAYMENT_API_BASE) {
+    try {
+      const resp = await fetch(`${PAYMENT_API_BASE}/api/create-checkout`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, plan: selectedPlan, deviceId, tgUserId, refCode })
+      });
+      const data = await resp.json();
+      if (resp.ok && data.checkoutUrl) {
+        window.location.href = data.checkoutUrl;
+        return;
+      }
+      resultBox.classList.remove("hidden");
+      resultBox.innerHTML = `<strong>Checkout error:</strong> ${data.error || "Unable to start payment."}`;
+      return;
+    } catch (err) {
+      resultBox.classList.remove("hidden");
+      resultBox.innerHTML = `<strong>Network error:</strong> ${err.message}`;
+      return;
+    }
+  }
+
+  // Primary checkout flow: open official Telegram Bot with plan + Device ID pre-filled!
+  const planCode = selectedPlan === "pro-year" ? "year" : "life";
+  const devHex = deviceId.replace(/-/g, "");
+  const botStartParam = `buy_${planCode}_${devHex}`;
+  const botUrl = `https://t.me/${encodeURIComponent(TELEGRAM_BOT_USERNAME)}?start=${botStartParam}`;
+  const planText = selectedPlan === "pro-year" ? "Pro — 1 Year ($10)" : "Pro — Lifetime ($50)";
+  const isAr = currentLang === "ar";
+
   resultBox.classList.remove("hidden");
-  resultBox.innerHTML =
-    `<strong>Demo Ready — Checkout Payload Captured:</strong><br>` +
-    `Plan: <code>${selectedPlan}</code><br>` +
-    `Customer: ${name} (${email})<br>` +
-    `Device ID Lock: <code>${deviceId}</code><br><br>` +
-    `<small>Connect this form to <code>website/server/sign-license.mjs</code> + Stripe/LemonSqueezy webhook so the RSA private key signs and emails your real <code>KSPRO1...</code> key securely on the server.</small>`;
+  resultBox.innerHTML = isAr
+    ? `<strong>✅ تم تجهيز طلبك!</strong><br>` +
+      `الخطة: <b>${planText}</b><br>` +
+      `بصمة الجهاز: <code>${deviceId}</code><br><br>` +
+      `<a href="${botUrl}" target="_blank" rel="noopener" class="btn btn-gold btn-block" style="display:inline-block;text-align:center;margin-top:6px;">✈ افتح بوت تيليجرام لإكمال الدفع</a>` +
+      `<br><small class="muted">سيتم إنشاء طلبك تلقائياً برمز جهازك داخل المحادثة الخاصة بالبوت.</small>`
+    : `<strong>✅ Your order is ready!</strong><br>` +
+      `Plan: <b>${planText}</b><br>` +
+      `Device ID: <code>${deviceId}</code><br><br>` +
+      `<a href="${botUrl}" target="_blank" rel="noopener" class="btn btn-gold btn-block" style="display:inline-block;text-align:center;margin-top:6px;">✈ Open Telegram Bot &amp; Complete Payment</a>` +
+      `<br><small class="muted">Your plan and Device ID will be pre-filled privately inside the bot chat.</small>`;
+
+  window.open(botUrl, "_blank", "noopener");
 });
