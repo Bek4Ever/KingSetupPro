@@ -3,118 +3,519 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KingSetup Pro — Ultimate Windows Deployment &amp; Maintenance Suite</title>
-  <meta name="description" content="Install 200+ apps silently, update drivers, audit security, create custom $OEM$ Windows ISOs, and generate branded technician reports." />
+  <title>KingSetup Pro v2026.12.28 — Complete Windows Deployment, BIOS &amp; Maintenance Suite</title>
+  <meta name="description" content="KingSetup Pro v2026.12.28: Install 204+ apps silently, run built-in Services Hub (Infodoc BIOS Toolkit Pro, Fixyfier, Pi-hole DNS, Cleanly, Leech, VROOOM Vulkan), build $OEM$ Windows ISOs, and deliver branded technician reports. Available for Windows x64 and x86." />
+  <link rel="canonical" href="https://kingsetup.cv/" />
+  <meta property="og:title" content="KingSetup Pro — Complete Windows Toolkit for Power Users &amp; Technicians" />
+  <meta property="og:description" content="204+ silent apps, built-in BIOS Toolkit Pro, Fixyfier, Pi-hole DNS sinkhole, Cleanly, Leech, VROOOM Vulkan, $OEM$ ISO Creator, Royal Cyber UI, and x64/x86 portable binaries." />
+  <meta property="og:url" content="https://kingsetup.cv/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Sticky Royal Navbar -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#" class="brand">
         <span class="crown-badge">♛</span>
-        <span class="brand-text">KingSetup <strong>Pro</strong></span>
+        <span class="brand-title">KingSetup <strong>Pro</strong></span>
+        <span class="ver-chip">v2026.12.28</span>
       </a>
       <nav class="nav-links">
+        <a href="#services" data-i18n="navServices">Services Hub</a>
         <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#telegram" data-i18n="navCommunity">Telegram &amp; Rewards</a>
         <a href="#compare" data-i18n="navCompare">Free vs Pro</a>
         <a href="#pricing" data-i18n="navPricing">Pricing</a>
         <a href="#faq" data-i18n="navFaq">FAQ</a>
-        <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener">Telegram</a>
       </nav>
       <div class="nav-actions">
-        <button id="langToggle" class="btn btn-ghost">العربية</button>
-        <a href="#download" class="btn btn-gold" data-i18n="navDownload">Download</a>
+        <button id="langToggle" class="btn btn-ghost btn-sm" type="button">العربية</button>
+        <a href="#download" class="btn btn-gold btn-sm" data-i18n="navDownload">Download</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Hero + Interactive Royal Cyber Desktop Preview -->
     <section class="hero" id="download">
-      <div class="glow glow-gold"></div>
-      <div class="glow glow-blue"></div>
-      <div class="container hero-inner">
-        <div class="hero-pill" data-i18n="heroPill">v2026.12 • Windows 10 / 11 • Portable EXE • 5 Languages</div>
-        <h1 data-i18n="heroTitle">The All-in-One Windows Toolkit for <span>Power Users &amp; Technicians</span></h1>
-        <p class="hero-sub" data-i18n="heroSub">
-          Install 204+ apps silently, inspect hardware &amp; live temperatures, audit Windows security, customize bootable ISOs with $OEM$ auto-setup, and deliver branded HTML/PDF reports.
-        </p>
-        <div class="hero-cta">
-          <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest/download/KingSetupPro.exe" class="btn btn-primary btn-lg" data-i18n="btnDownloadFree">Download Free (Windows x64)</a>
-          <a href="#pricing" class="btn btn-outline btn-lg" data-i18n="btnGetPro">Get Pro License</a>
+      <div class="cyber-grid-bg"></div>
+      <div class="container">
+        <div class="hero-header">
+          <div class="hero-pill" data-i18n="heroPill">♛ v2026.12.28 • Windows 10 &amp; 11 (x64 &amp; x86) • Portable EXE • 5 Languages</div>
+          <h1 data-i18n="heroTitle">Optimize • Setup • Perform<br /><span>Your Complete Windows &amp; BIOS Toolkit</span></h1>
+          <p class="hero-sub" data-i18n="heroSub">
+            Install 204+ verified apps silently, run 6 built-in engineering &amp; maintenance services (Infodoc BIOS Toolkit Pro, Fixyfier, Pi-hole DNS, Cleanly, Leech &amp; VROOOM), build $OEM$ auto-setup Windows ISOs, and switch to the full-layout Royal Cyber Pro interface.
+          </p>
+          <div class="hero-cta">
+            <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest/download/KingSetupPro.exe" class="btn btn-primary btn-lg" data-i18n="btnDownloadX64">⬇ Download 64-bit (Windows x64)</a>
+            <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest/download/KingSetupPro-x86.exe" class="btn btn-outline btn-lg" data-i18n="btnDownloadX86">⬇ Download 32-bit (Windows x86)</a>
+            <a href="#pricing" class="btn btn-gold btn-lg" data-i18n="btnGetPro">♛ Get Pro License</a>
+          </div>
+          <div class="hero-trust">
+            <span data-i18n="trustAutoUpd">✓ Hands-Free Startup Auto-Update</span>
+            <span data-i18n="trustSha">✓ SHA-256 Verified Releases</span>
+            <span data-i18n="trustBios">✓ 1-Click Reboot to BIOS/UEFI</span>
+            <span data-i18n="trustOffline">✓ 100% Offline RSA-2048 Activation</span>
+          </div>
         </div>
+
+        <!-- Interactive Preview of the New Full-Layout Royal Cyber Pro Skin -->
+        <div class="royal-window" aria-label="KingSetup Pro Royal Cyber UI Preview">
+          <div class="rw-titlebar">
+            <div class="rw-brand">♛ KingSetup Pro <span class="ver-chip">ROYAL CYBER SKIN</span></div>
+            <div class="rw-tagline" data-i18n="rwTagline">Optimize • Setup • Perform</div>
+            <div class="rw-dots"><i></i><i></i><i></i></div>
+          </div>
+          <div class="rw-body">
+            <aside class="rw-sidebar">
+              <div class="rw-nav">
+                <button type="button" class="rw-tab active" data-preview="home" data-i18n="rwTabHome">🏠 Royal Home Deck</button>
+                <button type="button" class="rw-tab" data-preview="services" data-i18n="rwTabServices">🧰 Services Hub (6-in-1)</button>
+                <button type="button" class="rw-tab" data-preview="apps" data-i18n="rwTabApps">⬇ 204+ Silent Apps</button>
+                <button type="button" class="rw-tab" data-preview="bios" data-i18n="rwTabBios">🔬 BIOS Toolkit Pro</button>
+                <button type="button" class="rw-tab" data-preview="iso" data-i18n="rwTabIso">💿 Win Creator $OEM$</button>
+              </div>
+              <div class="rw-emblem">
+                <div class="rw-emblem-crown">♛</div>
+                <div class="rw-emblem-title">KingSetup Pro</div>
+                <div class="rw-emblem-sub" data-i18n="rwEmblemSub">Full-Layout Pro Skin</div>
+              </div>
+            </aside>
+
+            <div class="rw-stage">
+              <!-- Pane 1: Royal Cyber Home Deck -->
+              <div class="rw-pane active" id="pane-home">
+                <div class="rw-hero-banner">
+                  <div class="rw-hero-crown">♛</div>
+                  <h3><span>King</span>Setup <span>Pro</span></h3>
+                  <p data-i18n="rwBannerSub">Your Complete Windows Toolkit — Full Structural Pro Skin</p>
+                </div>
+
+                <div class="rw-cards-4">
+                  <div class="rw-fcard">
+                    <div class="rw-fcard-body">
+                      <div class="rw-fcard-icon">📦</div>
+                      <h4 data-i18n="rwC1Title">Install Programs</h4>
+                      <p data-i18n="rwC1Sub">Add Your Favorite Apps</p>
+                    </div>
+                    <div class="rw-fcard-bar bar-gold">›</div>
+                  </div>
+                  <div class="rw-fcard">
+                    <div class="rw-fcard-body">
+                      <div class="rw-fcard-icon">⚙️</div>
+                      <h4 data-i18n="rwC2Title">Install Drivers</h4>
+                      <p data-i18n="rwC2Sub">Keep Your Hardware Ready</p>
+                    </div>
+                    <div class="rw-fcard-bar bar-cyan">›</div>
+                  </div>
+                  <div class="rw-fcard">
+                    <div class="rw-fcard-body">
+                      <div class="rw-fcard-icon">🖥️</div>
+                      <h4 data-i18n="rwC3Title">System Info</h4>
+                      <p data-i18n="rwC3Sub">Live Temps &amp; Reboot to BIOS</p>
+                    </div>
+                    <div class="rw-fcard-bar bar-green">›</div>
+                  </div>
+                  <div class="rw-fcard">
+                    <div class="rw-fcard-body">
+                      <div class="rw-fcard-icon">🛠️</div>
+                      <h4 data-i18n="rwC4Title">Windows Tweaks</h4>
+                      <p data-i18n="rwC4Sub">Customize &amp; Optimize</p>
+                    </div>
+                    <div class="rw-fcard-bar bar-purple">›</div>
+                  </div>
+                </div>
+
+                <div class="rw-bottom-deck">
+                  <div class="rw-mini-box">
+                    <h5 data-i18n="rwSysTitle">💻 System Information</h5>
+                    <div class="rw-kv"><span>OS:</span><span>Windows 11 Pro 24H2</span></div>
+                    <div class="rw-kv"><span>CPU:</span><span>Intel Core i7 / Ryzen 7</span></div>
+                    <div class="rw-kv"><span>RAM:</span><span>16 GB Dual-Channel</span></div>
+                    <div class="rw-kv"><span>NVMe:</span><span>512 GB • S.M.A.R.T Healthy</span></div>
+                  </div>
+
+                  <div class="rw-orb" data-i18n="rwStartOpt">⊞<br />Start Optimization</div>
+
+                  <div class="rw-mini-box">
+                    <h5 data-i18n="rwQtTitle">⚡ Quick Tools</h5>
+                    <div class="rw-kv"><span>✔</span><span data-i18n="rwQt1">Clean Temp &amp; Caches</span></div>
+                    <div class="rw-kv"><span>✔</span><span data-i18n="rwQt2">Optimize Performance</span></div>
+                    <div class="rw-kv"><span>✔</span><span data-i18n="rwQt3">Fixyfier Guided Repair</span></div>
+                    <div class="rw-kv"><span>✔</span><span data-i18n="rwQt4">Upgrade All PC Apps</span></div>
+                  </div>
+
+                  <div class="rw-shield">
+                    <div class="rw-shield-icon">🛡️</div>
+                    <span data-i18n="rwSafe">Safe &amp; Secure</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pane 2: Services Hub -->
+              <div class="rw-pane" id="pane-services">
+                <div class="rw-preview-grid">
+                  <div class="rw-pitem">
+                    <h4><span>🔬 Infodoc BIOS Toolkit Pro</span><span class="tier-pill tier-pro">PRO</span></h4>
+                    <p data-i18n="rwSv1">8-in-1 SPI/UEFI dump analyzer, .CAP stripper, DMI + OEM MSDM key + MAC transfer, Clean Intel ME injection &amp; Dual-SPI split/merge.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4><span>🩺 Fixyfier Repair Hub</span><span class="tier-pill tier-pro">PRO</span></h4>
+                    <p data-i18n="rwSv2">PC Detective diagnostics, 21 transparent Windows repairs with CLI preview &amp; auto Restore Point guard, plus 8 Troubleshooters.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4><span>🕳️ Pi-hole DNS Sinkhole</span><span class="tier-pill tier-free">FREE</span></h4>
+                    <p data-i18n="rwSv3">System-wide ad, tracker &amp; malware blocking (StevenBlack, AdAway, URLHaus), Whitelist/Blacklist &amp; 1-click Docker LAN server.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4><span>🧹 Cleanly Smart Storage</span><span class="tier-pill tier-free">FREE</span></h4>
+                    <p data-i18n="rwSv4">Multi-profile browser/app cache cleaner with lock protection, old downloads (&gt;30d) &amp; 2-stage SHA-256 duplicate finder.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4><span>🌿 Leech Dev &amp; Git Explorer</span><span class="tier-pill tier-free">FREE</span></h4>
+                    <p data-i18n="rwSv5">Purge node_modules, target, bin/obj, .next &amp; .venv safely; inspect dirty Git worktrees &amp; compact repos with git gc.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4><span>⚡ VROOOM Vulkan 1.4</span><span class="tier-pill tier-free">FREE</span></h4>
+                    <p data-i18n="rwSv6">Inspect Khronos Vulkan ICD drivers, reset corrupted NVIDIA/AMD/Intel/DirectX shader caches, or build google/vrooom in WSL2.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pane 3: Silent Apps -->
+              <div class="rw-pane" id="pane-apps">
+                <div class="rw-preview-grid">
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwAp1Title">🚀 204+ Curated Apps in 22 Categories</h4>
+                    <p data-i18n="rwAp1Desc">Browsers, Dev Tools, Emulators (RPCS3, PCSX2, Dolphin, RetroArch), Gaming, Privacy (Proton VPN, Mullvad, Bitwarden), Office &amp; Runtimes.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwAp2Title">🔄 Full-PC Software Updater</h4>
+                    <p data-i18n="rwAp2Desc">Scans and upgrades every outdated application installed on your PC — not just catalog items — with live progress bars and logs.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwAp3Title">⚡ 1-Click Essentials Preset</h4>
+                    <p data-i18n="rwAp3Desc">Selects your core post-format stack (Browser, 7-Zip, VLC, Everything, Notepad++, SumatraPDF &amp; runtimes) in one click.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwAp4Title">🛡️ Smart Admin / User Fallback</h4>
+                    <p data-i18n="rwAp4Desc">Automatically handles user-context installers like Spotify, blocks conflicting dual-antivirus selection, and verifies SHA-256 hashes.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pane 4: BIOS Toolkit Pro -->
+              <div class="rw-pane" id="pane-bios">
+                <div class="rw-preview-grid">
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwBi1Title">1–2. Deep SPI / IFD Parser &amp; .CAP Stripper</h4>
+                    <p data-i18n="rwBi1Desc">Parses Intel Flash Descriptor FLREG0..4 regions, ME/BIOS offsets &amp; strips ASUS/AMI/Insydes UEFI .CAP capsules to raw SPI programmer binaries.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwBi2Title">3. Customer DMI + MSDM Key + MAC Transfer</h4>
+                    <p data-i18n="rwBi2Desc">Migrates serial numbers, OEM Windows OA3/MSDM 25-char product key, and Intel GbE MAC address from corrupted dump to clean donor BIOS.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwBi3Title">4–6. Clean ME Injection &amp; $VSS NVRAM Reset</h4>
+                    <p data-i18n="rwBi3Desc">Extracts individual SPI regions, injects clean Intel ME firmware to fix 30-sec boot delay, and clears $VSS/$SVS UEFI NVRAM locks.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwBi4Title">7–8. Dual-SPI Split/Merge, Diff &amp; Host Backup</h4>
+                    <p data-i18n="rwBi4Desc">Splits/merges 8MB+4MB ↔ 12MB dual-chip boards, runs byte-level binary diffs, and exports live PC SMBIOS/OA3 key backups.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pane 5: Win Creator $OEM$ -->
+              <div class="rw-pane" id="pane-iso">
+                <div class="rw-preview-grid">
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwWc1Title">🤖 $OEM$ Zero-Touch Post-Format Setup</h4>
+                    <p data-i18n="rwWc1Desc">Embeds KingSetup Pro + your saved JSON profile inside the Windows ISO so all apps, drivers &amp; tweaks install automatically on first boot.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwWc2Title">⚙️ Full UnattendedWinstall Engine</h4>
+                    <p data-i18n="rwWc2Desc">Bypass TPM/SecureBoot/RAM checks, force Local Account, configure Region/Keyboard/Edition, and apply privacy &amp; hardening policies.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwWc3Title">📦 Offline install.wim &amp; .MSU Servicing</h4>
+                    <p data-i18n="rwWc3Desc">Strip unwanted AppX bloat directly from install.wim, inject .msu cumulative updates &amp; host hardware drivers, and repack bootable ISO.</p>
+                  </div>
+                  <div class="rw-pitem">
+                    <h4 data-i18n="rwWc4Title">🔥 Safe USB Burner &amp; Hyper-V 1-Click Test</h4>
+                    <p data-i18n="rwWc4Desc">Typed disk-number confirmation prevents accidental disk wipes, verify ISO SHA-256, or boot-test your custom ISO in Hyper-V instantly.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rw-statusbar">
+            <span class="rw-ready" data-i18n="rwStatusReady">● Ready to use! • Auto-Update Active • Minimize-to-Tray Enabled</span>
+            <span data-i18n="rwStatusCopy">جميع الحقوق محفوظة لـ Bekhiti_Info • kingsetup.cv</span>
+          </div>
+        </div>
+
+        <!-- 6-Stat Bar -->
         <div class="hero-stats">
           <div><strong>204+</strong><span data-i18n="statApps">Silent Apps</span></div>
           <div><strong>22</strong><span data-i18n="statCats">Categories</span></div>
-          <div><strong>5</strong><span data-i18n="statLangs">Languages (RTL)</span></div>
-          <div><strong>100%</strong><span data-i18n="statOffline">Offline Activation</span></div>
+          <div><strong>6</strong><span data-i18n="statServices">Built-in Services</span></div>
+          <div><strong>x64 / x86</strong><span data-i18n="statArch">64-bit &amp; 32-bit</span></div>
+          <div><strong>5</strong><span data-i18n="statLangs">Languages (Full AR)</span></div>
+          <div><strong>100%</strong><span data-i18n="statOffline">Offline RSA Keys</span></div>
         </div>
       </div>
     </section>
 
-    <!-- Features -->
+    <!-- NEW: Built-in Services Hub Showcase -->
+    <section class="section alt-bg" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-gold" data-i18n="srvEyebrow">NEW IN v2026.12.28 — NATIVE SERVICES HUB</span>
+          <h2 class="section-title" data-i18n="srvTitle">6 Specialized Engines Built Directly Into KingSetup Pro</h2>
+          <p class="section-sub" data-i18n="srvSub">Not external installers — dedicated native services engineered inside the app for motherboard repair labs, developers, gamers, and everyday Windows users.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. BIOS Toolkit Pro -->
+          <article class="service-card pro-service">
+            <div class="service-top">
+              <div class="service-icon">🔬</div>
+              <span class="tier-pill tier-pro" data-i18n="badgeProTech">★ PRO TECHNICIAN</span>
+            </div>
+            <h3 data-i18n="s1Title">Infodoc BIOS Toolkit Pro (8-in-1 Firmware Lab)</h3>
+            <p data-i18n="s1Desc">Complete SPI/UEFI motherboard firmware workstation: analyze Intel Flash Descriptor (FLREG0..4), strip .CAP update headers, transfer customer DMI Serial + OEM Windows MSDM key + GbE MAC to donor dumps, inject Clean Intel ME, split/merge Dual-SPI chips (8MB+4MB ↔ 12MB), reset $VSS NVRAM locks, run binary diffs, and backup live host OA3 keys.</p>
+            <div class="tag-list">
+              <span>SPI / IFD FLREG</span>
+              <span>.CAP Stripper</span>
+              <span>DMI + MSDM + MAC</span>
+              <span>Clean Intel ME</span>
+              <span>Dual-SPI 8+4MB</span>
+              <span>$VSS NVRAM Reset</span>
+            </div>
+          </article>
+
+          <!-- 2. Fixyfier -->
+          <article class="service-card pro-service">
+            <div class="service-top">
+              <div class="service-icon">🩺</div>
+              <span class="tier-pill tier-pro" data-i18n="badgeProTech">★ PRO TECHNICIAN</span>
+            </div>
+            <h3 data-i18n="s2Title">Fixyfier — Guided Windows Repair &amp; PC Detective</h3>
+            <p data-i18n="s2Desc">Intelligent PC Detective scans Windows health, network stack, update store, disk integrity, and system files — paired with 21 transparent 1-click repair tasks showing exact raw CLI commands before execution, automatic System Restore Point protection, and 8 native Windows Troubleshooters.</p>
+            <div class="tag-list">
+              <span>PC Detective Scan</span>
+              <span>21 Guided Repairs</span>
+              <span>Raw CLI Transparency</span>
+              <span>Auto Restore Point</span>
+              <span>8 Troubleshooters</span>
+            </div>
+          </article>
+
+          <!-- 3. Pi-hole -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">🕳️</div>
+              <span class="tier-pill tier-free" data-i18n="badgeFree">INCLUDED FREE</span>
+            </div>
+            <h3 data-i18n="s3Title">Pi-hole DNS Ad, Tracker &amp; Malware Sinkhole</h3>
+            <p data-i18n="s3Desc">Block ads, telemetry trackers, and malicious domains across your entire Windows system using curated feeds (StevenBlack Unified, AdAway, Abuse.ch URLHaus &amp; offline AdTech), manage custom Whitelist/Blacklist rules, test domains live, or deploy a full LAN-wide Docker Pi-hole server in one click.</p>
+            <div class="tag-list">
+              <span>System-Wide Sinkhole</span>
+              <span>StevenBlack &amp; URLHaus</span>
+              <span>Whitelist / Blacklist</span>
+              <span>1-Click Docker LAN</span>
+            </div>
+          </article>
+
+          <!-- 4. Cleanly -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">🧹</div>
+              <span class="tier-pill tier-free" data-i18n="badgeFree">INCLUDED FREE</span>
+            </div>
+            <h3 data-i18n="s4Title">Cleanly — Smart Storage, Caches &amp; SHA-256 Duplicates</h3>
+            <p data-i18n="s4Desc">Reclaim gigabytes safely: scans multi-profile browser &amp; app caches with running-process lock protection so active browsers are never corrupted, spots forgotten old downloads (&gt;30 days), and runs a fast 2-stage size + exact SHA-256 duplicate file detector.</p>
+            <div class="tag-list">
+              <span>Safe Lock Guard</span>
+              <span>Multi-Profile Caches</span>
+              <span>Old Downloads (&gt;30d)</span>
+              <span>SHA-256 Duplicates</span>
+            </div>
+          </article>
+
+          <!-- 5. Leech -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">🌿</div>
+              <span class="tier-pill tier-free" data-i18n="badgeFree">INCLUDED FREE</span>
+            </div>
+            <h3 data-i18n="s5Title">Leech — Developer Cache &amp; Git Worktree Explorer</h3>
+            <p data-i18n="s5Desc">Built for developers: verifies project manifests (Cargo.toml, package.json, .csproj, pyproject.toml) before purging heavy build artifacts (target, node_modules, bin/obj, .next, .venv, .gradle), inspects dirty Git repositories &amp; worktrees, runs git gc compaction, and maps folder disk usage.</p>
+            <div class="tag-list">
+              <span>node_modules / target / bin</span>
+              <span>Manifest-Verified</span>
+              <span>Git Worktree &amp; git gc</span>
+              <span>Folder Space Map</span>
+            </div>
+          </article>
+
+          <!-- 6. VROOOM -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon">⚡</div>
+              <span class="tier-pill tier-free" data-i18n="badgeFree">INCLUDED FREE</span>
+            </div>
+            <h3 data-i18n="s6Title">VROOOM — Vulkan 1.4 Inspector &amp; GPU Shader Manager</h3>
+            <p data-i18n="s6Desc">Inspect registered Khronos Vulkan Loader &amp; ICD driver JSON manifests, eliminate game micro-stuttering by resetting corrupted NVIDIA, AMD, Intel &amp; DirectX shader caches, open the DirectX WARP CPU panel, or compile Google's Cranelift SIMD CPU Vulkan driver (W=4/16/64) via WSL2.</p>
+            <div class="tag-list">
+              <span>Vulkan 1.4 ICD JSON</span>
+              <span>NVIDIA / AMD / DX Shaders</span>
+              <span>DirectX WARP</span>
+              <span>WSL2 google/vrooom</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Toolkit Features (9 Cards) -->
     <section class="section" id="features">
       <div class="container">
-        <h2 class="section-title" data-i18n="featTitle">Everything You Need After a Fresh Windows Install</h2>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="featEyebrow">COMPLETE WINDOWS LIFECYCLE</span>
+          <h2 class="section-title" data-i18n="featTitle">Every Tool Needed Before, During &amp; After Formatting Windows</h2>
+          <p class="section-sub" data-i18n="featSub">Fully translated into Arabic (RTL), English, French, Spanish, and German — running natively on both 64-bit and 32-bit Windows.</p>
+        </div>
+
         <div class="grid-3">
           <article class="card">
-            <div class="icon">⬇</div>
-            <h3 data-i18n="f1Title">Silent App Installer</h3>
-            <p data-i18n="f1Desc">204+ verified apps across 22 categories including Emulators, Dev Tools, Browsers, Privacy &amp; Runtimes — powered by WinGet and direct SHA-256 checks.</p>
+            <div class="icon-box">⬇</div>
+            <h3 data-i18n="f1Title">204+ Silent Apps &amp; Full-PC Updater</h3>
+            <p data-i18n="f1Desc">22 organized categories including Emulators, Dev, Browsers, Privacy &amp; Legacy VC++ Runtimes — plus full-PC software update scanning with live GUI progress bars.</p>
           </article>
           <article class="card">
-            <div class="icon">🛡</div>
-            <h3 data-i18n="f2Title">Security Audit &amp; Tweaks</h3>
-            <p data-i18n="f2Desc">Inspect Defender, SMB1, RDP, UAC, BitLocker, Secure Boot, open TCP ports, and blank passwords — plus safe risk-badged privacy &amp; performance tweaks.</p>
+            <div class="icon-box">♛</div>
+            <h3 data-i18n="f2Title">Full-Layout Royal Cyber Pro Skin</h3>
+            <p data-i18n="f2Desc">Transforms the entire visual layout of the program — Golden Crown Hero Deck, 4 glossy color-coded action cards, circular Start Optimization orb, and multiple themes.</p>
           </article>
           <article class="card">
-            <div class="icon">💿</div>
-            <h3 data-i18n="f3Title">Win Creator + $OEM$ ISO</h3>
-            <p data-i18n="f3Desc">Generate autounattend.xml, bypass TPM/NRO, remove bloat from install.wim, burn bootable USB, and bundle KingSetup Pro to auto-install apps after format.</p>
+            <div class="icon-box">📊</div>
+            <h3 data-i18n="f3Title">CPU-Z Hardware, Sensors &amp; Reboot to BIOS</h3>
+            <p data-i18n="f3Desc">Live CPU/RAM/temperature charts, S.M.A.R.T disk health, laptop battery report, BIOS OEM Windows key reader, dead-pixel test, and 1-click Reboot directly into UEFI/BIOS.</p>
           </article>
           <article class="card">
-            <div class="icon">📊</div>
-            <h3 data-i18n="f4Title">Live Hardware &amp; Health</h3>
-            <p data-i18n="f4Desc">CPU-Z style hardware specs, live CPU/RAM/temp sparklines, S.M.A.R.T disk health, battery reports, benchmarks, and dead-pixel screen tester.</p>
+            <div class="icon-box">🛡️</div>
+            <h3 data-i18n="f4Title">Security Audit &amp; Risk-Badged Tweaks</h3>
+            <p data-i18n="f4Desc">Audits Defender, SMB1, RDP, UAC, BitLocker, Secure Boot, open ports &amp; blank passwords — plus 44 Safe/Medium/Advanced tweaks with Dry-Run Preview &amp; 1-click Undo.</p>
           </article>
           <article class="card">
-            <div class="icon">📄</div>
-            <h3 data-i18n="f5Title">Branded Customer Reports</h3>
-            <p data-i18n="f5Desc">Generate crisp printable HTML/PDF service reports with your shop name, customer name, health &amp; security scores, and recent actions.</p>
+            <div class="icon-box">💿</div>
+            <h3 data-i18n="f5Title">Win Creator + $OEM$ ISO &amp; USB Burner</h3>
+            <p data-i18n="f5Desc">Build custom Windows 11/10 ISOs, bypass TPM/NRO, service offline install.wim, bundle KingSetup Pro via $OEM$ for automatic post-format installation, and burn USB safely.</p>
           </article>
           <article class="card">
-            <div class="icon">🔐</div>
-            <h3 data-i18n="f6Title">Hardware-Locked Offline Keys</h3>
-            <p data-i18n="f6Desc">RSA-SHA256 digitally signed licenses bound to the customer's Device ID — instant activation on freshly formatted PCs even without internet.</p>
+            <div class="icon-box">🔌</div>
+            <h3 data-i18n="f6Title">Driver Scanner, Backup &amp; DDU Tools</h3>
+            <p data-i18n="f6Desc">Detects missing hardware drivers immediately, checks Windows Update driver updates, matches offline INF packs, backs up host drivers, and includes DDU &amp; NVCleanstall.</p>
           </article>
+          <article class="card">
+            <div class="icon-box">🔐</div>
+            <h3 data-i18n="f7Title">AES-256 Pre-Format User Migration</h3>
+            <p data-i18n="f7Desc">Export Desktop, Documents, Pictures, Browser Bookmarks, and saved Wi-Fi passwords into a password-encrypted AES-256 archive before formatting and restore in one click.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">📄</div>
+            <h3 data-i18n="f8Title">Branded HTML/PDF Technician Reports</h3>
+            <p data-i18n="f8Desc">Deliver professional service reports bearing your repair shop name, customer details, hardware health score, security audit score, and completed maintenance log.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">🔄</div>
+            <h3 data-i18n="f9Title">Hands-Free Startup Auto-Updater</h3>
+            <p data-i18n="f9Desc">Automatically verifies SHA-256 release manifests on startup, syncs new catalog apps, and updates the x64 or x86 executable seamlessly without clicking Check.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telegram Bot: Referrals + AI Assistant + Private Checkout -->
+    <section class="section alt-bg" id="telegram">
+      <div class="container">
+        <div class="tg-showcase">
+          <div class="tg-grid">
+            <div>
+              <span class="eyebrow eyebrow-gold" data-i18n="tgEyebrow">OFFICIAL TELEGRAM ECOSYSTEM</span>
+              <h2 class="section-title" data-i18n="tgTitle">AI Support, Private Checkout &amp; Free Pro Referral Rewards</h2>
+              <p class="muted" data-i18n="tgSub">Our Cloudflare-powered Telegram Bot keeps every conversation 100% private in direct messages while connecting you to our community.</p>
+
+              <div class="tg-points">
+                <div class="tg-point">
+                  <div class="tg-point-icon">🤖</div>
+                  <div>
+                    <strong data-i18n="tgP1Title">Instant AI Product Assistant (/ask)</strong>
+                    <span data-i18n="tgP1Desc">Ask any question about KingSetup Pro features, Win Creator, or BIOS Toolkit Pro in Arabic or English — or get connected to admin support.</span>
+                  </div>
+                </div>
+                <div class="tg-point">
+                  <div class="tg-point-icon">🔒</div>
+                  <div>
+                    <strong data-i18n="tgP2Title">100% Private Order &amp; Editable Device ID (/device)</strong>
+                    <span data-i18n="tgP2Desc">Mistyped your Device ID? Edit it anytime with one tap inside the bot, send your payment receipt privately, and receive your hardware-locked key in DM.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-cta" style="justify-content:flex-start;margin-bottom:0;">
+                <a href="https://t.me/kingsetup_Pro_bot" target="_blank" rel="noopener" class="btn btn-gold" data-i18n="btnOpenBot">✈ Open Official Bot (@kingsetup_Pro_bot)</a>
+                <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="btnJoinGroup">💬 Join Telegram Group (@kingsetuppro)</a>
+              </div>
+            </div>
+
+            <div class="tg-card-box">
+              <div class="big-gift">🎁</div>
+              <h3 data-i18n="tgGiftTitle">Invite 3 Friends = 30 Days of Pro FREE!</h3>
+              <p data-i18n="tgGiftDesc">Open the official Telegram bot, grab your personal referral link, and invite 3 friends to join — the bot automatically unlocks a 30-day hardware-bound Pro license for your PC.</p>
+              <a href="https://t.me/kingsetup_Pro_bot?start=referral" target="_blank" rel="noopener" class="btn btn-primary btn-block" data-i18n="btnClaimRef">Get Your Referral Link ✈</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Free vs Pro Comparison -->
-    <section class="section alt-bg" id="compare">
+    <section class="section" id="compare">
       <div class="container">
-        <h2 class="section-title" data-i18n="cmpTitle">Free vs Pro Comparison</h2>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="cmpEyebrow">EDITION COMPARISON</span>
+          <h2 class="section-title" data-i18n="cmpTitle">Free vs Pro — Transparent Feature Breakdown</h2>
+        </div>
+
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th data-i18n="cmpColFeat">Feature</th>
                 <th>Free</th>
-                <th class="gold-col">Pro</th>
+                <th class="gold-col">Pro ♛</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td data-i18n="r1">Silent Catalog Install &amp; Official Catalog Updates</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-              <tr><td data-i18n="r2">Hardware Info, Drivers, Cleaner, Startup &amp; Tweaks</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-              <tr><td data-i18n="r3">AES-256 Encrypted Backup &amp; Basic Win Creator (ISO + USB)</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-              <tr><td data-i18n="r4">Scheduled Maintenance Tasks</td><td>3 max</td><td class="gold">Unlimited</td></tr>
-              <tr><td data-i18n="r5">Branded Technician Reports (HTML / PDF)</td><td>—</td><td class="gold">✓</td></tr>
-              <tr><td data-i18n="r6">CLI Silent Automation (--apply profile.json --silent)</td><td>—</td><td class="gold">✓</td></tr>
-              <tr><td data-i18n="r7">Post-Format $OEM$ Auto-Setup ISO</td><td>—</td><td class="gold">✓</td></tr>
-              <tr><td data-i18n="r8">Offline install.wim Servicing &amp; Custom Remote Catalog</td><td>—</td><td class="gold">✓</td></tr>
-              <tr><td data-i18n="r9">Technician Templates (Gaming, Office, Café, Studio)</td><td>—</td><td class="gold">✓</td></tr>
-              <tr><td data-i18n="r10">Commercial Use + Extra Skins + Priority Discord</td><td data-i18n="rPersonal">Personal</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r1">204+ Silent App Installer, Full-PC Updater &amp; Hands-Free Auto-Update (x64 &amp; x86)</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+              <tr><td data-i18n="r2">Free Services Hub: Pi-hole DNS Sinkhole, Cleanly, Leech Dev &amp; VROOOM Vulkan</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+              <tr><td data-i18n="r3">CPU-Z Hardware Info, Live Sensors, Reboot to BIOS/UEFI, Drivers, Cleaner &amp; Tweaks</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+              <tr><td data-i18n="r4">Security Audit, Dry-Run Preview, Undo History &amp; Basic Win Creator (ISO + USB)</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+              <tr><td data-i18n="r5">Scheduled Automatic Maintenance Tasks</td><td data-i18n="r5Free">3 max</td><td class="gold" data-i18n="r5Pro">Unlimited</td></tr>
+              <tr><td data-i18n="r6">Infodoc BIOS Toolkit Pro (8-in-1 SPI / IFD / .CAP / DMI + MSDM + MAC / Clean ME / NVRAM)</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r7">Fixyfier Guided Repair Hub (PC Detective + 21 CLI-Transparent Repairs + Restore Guard)</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r8">Full-Layout Royal Cyber Pro Skin + Exclusive Obsidian Gold &amp; Nordic Pro Themes</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r9">Post-Format $OEM$ Auto-Setup ISO, Offline install.wim &amp; .MSU Servicing</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r10">Branded Technician Customer Reports (HTML / PDF) &amp; AES-256 Encrypted Migration</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r11">CLI Silent Automation (--apply profile.json --silent) &amp; Shop Presets</td><td>—</td><td class="gold">✓</td></tr>
+              <tr><td data-i18n="r12">Usage Rights &amp; Priority Support</td><td data-i18n="rPersonal">Personal</td><td class="gold" data-i18n="rCommercial">Commercial + Priority</td></tr>
             </tbody>
           </table>
         </div>
@@ -122,92 +523,124 @@
     </section>
 
     <!-- Pricing -->
-    <section class="section" id="pricing">
+    <section class="section alt-bg" id="pricing">
       <div class="container">
-        <h2 class="section-title" data-i18n="priceTitle">Simple, Honest Pricing</h2>
+        <div class="section-head">
+          <span class="eyebrow eyebrow-gold" data-i18n="priceEyebrow">SIMPLE PRICING • NO FORCED SUBSCRIPTIONS</span>
+          <h2 class="section-title" data-i18n="priceTitle">Choose Your KingSetup Pro Edition</h2>
+          <p class="section-sub" data-i18n="priceSub">Cryptographically signed RSA-SHA256 offline keys locked to your PC's Device ID — works forever even without internet.</p>
+        </div>
+
         <div class="grid-3">
+          <!-- Free -->
           <article class="card price-card">
-            <h3 data-i18n="pFreeTitle">Free</h3>
+            <h3 data-i18n="pFreeTitle">Free Edition</h3>
             <div class="price">$0</div>
-            <p class="muted" data-i18n="pFreeSub">Personal / Home use forever</p>
+            <p class="muted" data-i18n="pFreeSub">Personal &amp; Home use forever</p>
             <ul>
-              <li>✓ 204+ silent apps &amp; updates</li>
-              <li>✓ Drivers, Cleaner, Tweaks &amp; Config</li>
-              <li>✓ AES-256 backup &amp; basic ISO/USB</li>
-              <li>✓ Up to 3 scheduled tasks</li>
+              <li data-i18n="pf1">✓ 204+ silent apps &amp; full-PC updater</li>
+              <li data-i18n="pf2">✓ Pi-hole, Cleanly, Leech &amp; VROOOM services</li>
+              <li data-i18n="pf3">✓ Drivers, Cleaner, Tweaks &amp; Reboot to BIOS</li>
+              <li data-i18n="pf4">✓ Basic Win Creator ISO/USB &amp; 3 scheduled tasks</li>
             </ul>
-            <a href="#download" class="btn btn-outline btn-block" data-i18n="btnDownloadFree">Download Free</a>
+            <div class="price-stack-btns">
+              <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest/download/KingSetupPro.exe" class="btn btn-outline btn-block" data-i18n="btnDl64Short">⬇ Download 64-bit (x64)</a>
+              <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest/download/KingSetupPro-x86.exe" class="btn btn-outline btn-block btn-sm" data-i18n="btnDl32Short">⬇ Download 32-bit (x86)</a>
+            </div>
           </article>
 
+          <!-- Pro 1 Year -->
           <article class="card price-card">
             <h3 data-i18n="pYearTitle">Pro — 1 Year</h3>
-            <div class="price">$10<span>/yr</span></div>
-            <p class="muted" data-i18n="pYearSub">1 PC • Device ID locked • Offline key</p>
+            <div class="price">$10<span data-i18n="perYr">/ year</span></div>
+            <p class="muted" data-i18n="pYearSub">1 PC • Device ID locked • 100% Offline key</p>
             <ul>
-              <li>✓ All Technician &amp; Pro tools</li>
-              <li>✓ $OEM$ ISO + CLI automation</li>
-              <li>✓ Branded HTML/PDF reports</li>
-              <li>✓ Priority Discord support</li>
+              <li data-i18n="py1">✓ Infodoc BIOS Toolkit Pro (all 8 tools)</li>
+              <li data-i18n="py2">✓ Fixyfier Guided Repair Hub &amp; PC Detective</li>
+              <li data-i18n="py3">✓ Full-Layout Royal Cyber Pro Skin</li>
+              <li data-i18n="py4">✓ $OEM$ ISO, install.wim, CLI &amp; HTML/PDF reports</li>
             </ul>
-            <button class="btn btn-outline btn-block buy-btn" data-plan="pro-year" data-label="Pro — 1 Year ($10)" data-i18n="btnBuyYear">Buy 1-Year Key</button>
+            <button type="button" class="btn btn-primary btn-block buy-btn" data-plan="pro-year" data-label="Pro — 1 Year ($10)" data-i18n="btnBuyYear">Buy 1-Year Key ($10)</button>
           </article>
 
+          <!-- Pro Lifetime -->
           <article class="card price-card featured">
-            <div class="badge" data-i18n="bestValue">MOST POPULAR</div>
+            <div class="badge" data-i18n="bestValue">♛ BEST VALUE</div>
             <h3 data-i18n="pLifeTitle">Pro — Lifetime</h3>
-            <div class="price">$50<span>once</span></div>
-            <p class="muted" data-i18n="pLifeSub">1 PC • Lifetime license • No subscription</p>
+            <div class="price">$50<span data-i18n="perOnce">one-time</span></div>
+            <p class="muted" data-i18n="pLifeSub">1 PC • Lifetime license • Pay once, own forever</p>
             <ul>
-              <li>✓ Everything in Pro — forever</li>
-              <li>✓ Unlimited scheduler &amp; templates</li>
-              <li>✓ Exclusive Obsidian Gold &amp; Nordic skins</li>
-              <li>✓ Commercial license for shops</li>
+              <li data-i18n="pl1">✓ Everything in Pro — unlocked forever</li>
+              <li data-i18n="pl2">✓ BIOS Toolkit Pro + Fixyfier + Royal Cyber Skin</li>
+              <li data-i18n="pl3">✓ Unlimited scheduler, $OEM$ ISO &amp; shop templates</li>
+              <li data-i18n="pl4">✓ Commercial repair shop license &amp; priority support</li>
             </ul>
-            <button class="btn btn-gold btn-block buy-btn" data-plan="pro-lifetime" data-label="Pro — Lifetime ($50)" data-i18n="btnBuyLife">Buy Lifetime Key</button>
+            <button type="button" class="btn btn-gold btn-block buy-btn" data-plan="pro-lifetime" data-label="Pro — Lifetime ($50)" data-i18n="btnBuyLife">♛ Buy Lifetime Key ($50)</button>
           </article>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section alt-bg" id="faq">
+    <section class="section" id="faq">
       <div class="container faq-list">
-        <h2 class="section-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="faqEyebrow">SUPPORT &amp; LICENSING</span>
+          <h2 class="section-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+
         <details open>
-          <summary data-i18n="q1">Where do I find my Device ID?</summary>
-          <p data-i18n="a1">Open KingSetup Pro → click the FREE badge (or Settings ⚙ → License) → click "Copy Device ID". Paste that XXXX-XXXX-XXXX-XXXX code at checkout.</p>
+          <summary data-i18n="q1">Where do I find my Device ID, and what if I mistype it?</summary>
+          <p data-i18n="a1">Open KingSetup Pro → click the FREE badge (or Settings ⚙ → License) → click "Copy Device ID" (format XXXX-XXXX-XXXX-XXXX). If you ever paste the wrong ID during checkout, you can tap "✏️ Change Device ID" or send /device inside our Telegram Bot before key approval.</p>
         </details>
         <details>
-          <summary data-i18n="q2">How do I pay and receive my license key?</summary>
-          <p data-i18n="a2">Enter your Device ID and continue to our official Telegram Bot. Once payment is confirmed, our secure backend signs a KSPRO1 RSA-SHA256 license locked to your Device ID and sends it privately in chat.</p>
+          <summary data-i18n="q2">How do payment and license delivery work?</summary>
+          <p data-i18n="a2">Click Buy on your chosen plan, enter your Device ID, and continue to our official Telegram Bot (@kingsetup_Pro_bot). Every chat with the bot is 100% private. Once your payment receipt or Stars checkout is confirmed, our Cloudflare signing engine delivers your KSPRO1 RSA-SHA256 license key directly in private chat.</p>
         </details>
         <details>
-          <summary data-i18n="q3">Does activation work offline after formatting Windows?</summary>
-          <p data-i18n="a3">Yes! Verification is 100% local using the embedded RSA-2048 public key. No internet connection is required to activate or run Pro.</p>
+          <summary data-i18n="q3">Does Pro activation work offline after formatting Windows?</summary>
+          <p data-i18n="a3">Yes! Verification is 100% local using the embedded RSA-2048 public key inside KingSetupPro.exe. Because your Device ID is derived from motherboard/CPU hardware identifiers, your key re-activates offline even after a clean Windows reinstall on the same PC.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">Should I download the 64-bit (x64) or 32-bit (x86) version?</summary>
+          <p data-i18n="a4">Choose 64-bit (KingSetupPro.exe) for all modern Windows 10 and Windows 11 PCs. Choose 32-bit (KingSetupPro-x86.exe) for legacy 32-bit Windows 10 installations or older service machines. Our built-in Auto-Updater automatically detects your architecture and downloads the matching binary.</p>
+        </details>
+        <details>
+          <summary data-i18n="q5">Are BIOS Toolkit Pro, Fixyfier, Pi-hole, Cleanly, Leech &amp; VROOOM separate downloads?</summary>
+          <p data-i18n="a5">No! All 6 are built natively inside KingSetup Pro under the "Services Hub" tab — zero extra bloatware installed on your PC.</p>
         </details>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <span>♛ <strong>KingSetup Pro</strong> — © 2026</span>
-      <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener" style="color:#f59e0b;text-decoration:none;font-weight:600;">✈ Telegram: @kingsetuppro</a>
-      <span class="muted">Offline RSA-SHA256 Licensing • Third-party software downloaded from official publishers</span>
+      <div>
+        <span>♛ <strong>KingSetup Pro</strong> v2026.12.28 — </span>
+        <span class="copyright-gold" data-i18n="footerCopyright">All rights reserved to Bekhiti_Info © 2026</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://kingsetup.cv/">kingsetup.cv</a>
+        <a href="https://t.me/kingsetuppro" target="_blank" rel="noopener">✈ @kingsetuppro</a>
+        <a href="https://t.me/kingsetup_Pro_bot" target="_blank" rel="noopener">🤖 @kingsetup_Pro_bot</a>
+        <a href="https://github.com/Bek4Ever/KingSetupPro/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>
+        <a href="./privacy.html" data-i18n="footerPrivacy">Privacy Policy</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Checkout Modal (Collects Device ID -> calls /api/checkout) -->
-  <div id="checkoutModal" class="modal hidden" role="dialog" aria-modal="true">
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalPlanTitle">
     <div class="modal-card">
-      <button id="closeModal" class="modal-close" aria-label="Close">×</button>
+      <button id="closeModal" class="modal-close" type="button" aria-label="Close">×</button>
       <h3 id="modalPlanTitle">Pro — Lifetime ($50)</h3>
-      <p class="muted small" data-i18n="modalNote">Your license key will be cryptographically locked to the Device ID below and sent privately via our official Telegram Bot after payment.</p>
+      <p class="muted small" data-i18n="modalNote">Your license key will be cryptographically locked to the Device ID below and delivered privately via our official Telegram Bot after payment.</p>
 
       <form id="checkoutForm">
         <label>
-          <span data-i18n="lblName">Full Name / Shop Name (optional)</span>
-          <input type="text" id="custName" placeholder="e.g. KingBek Tech Shop" />
+          <span data-i18n="lblName">Full Name / Repair Shop Name (optional)</span>
+          <input type="text" id="custName" placeholder="e.g. Bekhiti_Info Lab" />
         </label>
         <label>
           <span data-i18n="lblEmail">Email Address (optional)</span>
@@ -218,7 +651,7 @@
           <input type="text" id="custDeviceId" required placeholder="A1B2-C3D4-E5F6-0718" maxlength="19" />
           <small id="deviceIdHint" class="hint">Format: XXXX-XXXX-XXXX-XXXX</small>
         </label>
-        <button type="submit" class="btn btn-gold btn-block btn-lg" data-i18n="btnProceedPay">Continue to Payment on Telegram Bot ✈</button>
+        <button type="submit" class="btn btn-gold btn-block btn-lg" data-i18n="btnProceedPay">Continue to Private Checkout on Telegram Bot ✈</button>
       </form>
 
       <div id="checkoutResult" class="result-box hidden"></div>
